@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111512">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Javier Martín — alta cocina de temporada, carta narrada y reservas directas.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Javier Martín — Alta cocina contemporánea</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">Javier Martín · Alta cocina contemporánea</div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Javier Martín, inicio">
+        <span class="brand-mark" aria-hidden="true">J</span>
+        <span>JAVIER MARTÍN</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#historia">La casa</a>
+        <a href="#menu">Menú</a>
+        <a href="#embajadores">Embajadores</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#reservas">Contacto</a>
+      </div>
+      <label class="language-picker"><span class="sr-only">Idioma</span>
+        <select id="language-select" aria-label="Idioma">
+          <option value="es">ES</option><option value="en">EN</option><option value="fr">FR</option>
+        </select>
+      </label>
+      <a class="nav-cta" href="#reservas">Reservar mesa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Cocina de origen</p>
+        <h1 id="hero-title">El sabor de<br>lo <em>extraordinario.</em></h1>
+        <p class="hero-copy">Una mirada contemporánea a la tradición, guiada por el producto, la temporada y el placer de compartir.</p>
+        <div class="hero-actions">
+          <a class="button" href="#reservas">Reserva tu experiencia</a>
+          <a class="text-link" href="#menu">Descubre nuestra carta</a>
+        </div>
+      </div>
+      <span class="hero-note">Cocina de temporada</span>
+    </section>
+
+    <section class="intro" id="historia" aria-labelledby="intro-title">
+      <div class="intro-grid container">
+        <div>
+          <p class="eyebrow">Nuestra filosofía</p>
+          <h2 id="intro-title">La belleza está<br>en lo esencial.</h2>
+        </div>
+        <div class="intro-text">
+          <p>Creemos en una cocina que escucha a la tierra. Cada plato nace de ingredientes escogidos en su mejor momento y de una búsqueda constante de equilibrio entre memoria y creatividad.</p>
+          <span class="signature">Con afecto, Javier<small>Chef</small></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">La carta · Temporada actual</p>
+          <h2 id="menu-title">Un menú con raíces.</h2>
+          <p>Producto excepcional, tratado con sensibilidad. Explora nuestra carta y encuentra tu próximo plato favorito.</p>
+        </div>
+        <div class="menu-tabs" role="tablist" aria-label="Categorías de la carta">
+          <button class="menu-tab" type="button" role="tab" id="tab-entrantes" aria-controls="menu-items" aria-selected="true" data-category="entrantes">Entrantes</button>
+          <button class="menu-tab" type="button" role="tab" id="tab-principales" aria-controls="menu-items" aria-selected="false" data-category="principales">Principales</button>
+          <button class="menu-tab" type="button" role="tab" id="tab-postres" aria-controls="menu-items" aria-selected="false" data-category="postres">Postres</button>
+          <button class="menu-tab" type="button" role="tab" id="tab-bebidas" aria-controls="menu-items" aria-selected="false" data-category="bebidas">Bebidas</button>
+        </div>
+        <div class="menu-grid" id="menu-items" role="tabpanel" aria-labelledby="tab-entrantes" aria-live="polite"></div>
+        <p class="menu-footnote">Carta de ejemplo · Confirma platos, precios y alérgenos con el restaurante antes de publicar.</p>
+      </div>
+    </section>
+
+    <section class="narrative-section" id="narrativa" aria-labelledby="narrative-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Una mesa, muchas historias</p>
+          <h2 id="narrative-title">Escucha el origen.</h2>
+          <p>Javier comparte la historia del producto; Esther propone el maridaje. Elige idioma y escucha la narración.</p>
+        </div>
+        <div class="narrative-grid">
+          <article class="narrative-card" data-story="javier">
+            <p class="eyebrow">La historia · Javier</p>
+            <h3>El paisaje en el plato</h3>
+            <p class="narrative-copy" data-narrative-copy="javier"></p>
+            <button class="audio-button" type="button" data-narrator="javier" aria-pressed="false">▶ <span>Escuchar a Javier</span></button>
+          </article>
+          <article class="narrative-card" data-story="esther">
+            <p class="eyebrow">El maridaje · Esther</p>
+            <h3>El vino también cuenta</h3>
+            <p class="narrative-copy" data-narrative-copy="esther"></p>
+            <button class="audio-button" type="button" data-narrator="esther" aria-pressed="false">▶ <span>Escuchar a Esther</span></button>
+          </article>
+        </div>
+        <p class="audio-disclaimer">Narración sintetizada por el dispositivo como muestra. Las voces grabadas se incorporarán con autorización.</p>
+      </div>
+    </section>
+
+    <section class="experience" id="experiencia" aria-labelledby="experience-title">
+      <div class="experience-grid container">
+        <div class="experience-image" role="img" aria-label="Interior cálido y elegante del restaurante Javier Martín"></div>
+        <div class="experience-copy">
+          <p class="eyebrow">Un lugar para quedarse</p>
+          <h2 id="experience-title">El tiempo<br>se sirve en la mesa.</h2>
+          <p>Una sala íntima, una bodega viva y un equipo que cuida cada detalle. En Javier Martín, la hospitalidad es parte de cada receta.</p>
+          <a class="button button-dark" href="#reservas">Ven a conocernos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gift-section" id="tarjetas-regalo" aria-labelledby="gift-title">
+      <div class="container">
+        <div class="section-heading gift-heading">
+          <p class="eyebrow">Un detalle para recordar</p>
+          <h2 id="gift-title">Regala Javier Martín.</h2>
+          <p>Compra segura mediante Stripe. El QR se activa únicamente después de verificar el pago.</p>
+        </div>
+        <div class="gift-grid gift-purchase-grid">
+          <form class="gift-panel gift-form" id="gift-card-form">
+            <h3>Comprar tarjeta regalo</h3>
+            <div class="field">
+              <label for="gift-recipient">Nombre de quien recibe (opcional)</label>
+              <input id="gift-recipient" name="recipient" type="text" maxlength="60" placeholder="¿Para quién es?">
+            </div>
+            <div class="field">
+              <label for="gift-email">Correo para el recibo</label>
+              <input id="gift-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="gift-amount">Importe · EUR</label>
+              <select id="gift-amount" name="amount" required>
+                <option value="5000">50 €</option><option value="7500">75 €</option>
+                <option value="10000" selected>100 €</option><option value="15000">150 €</option><option value="20000">200 €</option>
+              </select>
+            </div>
+            <button class="button button-dark" type="submit">Continuar al pago seguro</button>
+            <p class="gift-demo-note">Entorno Stripe de pruebas. No se realizará un cargo real.</p>
+          </form>
+          <div class="gift-panel gift-result" id="gift-card-result" hidden aria-live="polite">
+            <div class="gift-result-copy">
+              <p class="eyebrow">Una experiencia para disfrutar</p>
+              <h3>Tarjeta regalo</h3>
+              <p id="gift-card-recipient"></p>
+              <p class="gift-value" id="gift-card-value"></p>
+              <p class="gift-code-label">Código de la tarjeta</p>
+              <strong class="gift-code" id="gift-card-code"></strong>
+              <p class="gift-expiry" id="gift-card-expiry"></p>
+              <button class="text-button" id="download-gift-card" type="button">Descargar código QR</button>
+            </div>
+            <div class="gift-qr" id="gift-card-qr" role="img" aria-label="Código QR de la tarjeta regalo"></div>
+          </div>
+          <p class="gift-status gift-payment-status" id="gift-payment-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation" id="reservas" aria-labelledby="reservation-title">
+      <div class="reservation-grid container">
+        <div class="reservation-copy">
+          <p class="eyebrow">Tu mesa te espera</p>
+          <h2 id="reservation-title">Hagamos<br>un plan.</h2>
+          <p>Cuéntanos cuándo te gustaría venir. Nuestro equipo confirmará tu solicitud lo antes posible.</p>
+          <div class="contact-detail"><strong>Encuéntranos</strong><span class="contact-value" id="restaurant-address">Añadir dirección real antes del lanzamiento</span></div>
+          <div class="contact-detail"><strong>Escríbenos o llámanos</strong><span class="contact-value" id="restaurant-phone">Añadir teléfono de reservas</span></div>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <div class="field">
+            <label for="guest-name">Nombre</label>
+            <input id="guest-name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required>
+          </div>
+          <div class="field">
+            <label for="guest-email">Correo electrónico</label>
+            <input id="guest-email" name="email" type="email" autocomplete="email" placeholder="nombre@correo.com" required>
+          </div>
+          <div class="field">
+            <label for="booking-date">Fecha</label>
+            <input id="booking-date" name="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="booking-time">Hora</label>
+            <select id="booking-time" name="time" required>
+              <option value="">Selecciona una hora</option>
+              <option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option>
+              <option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="guest-count">Comensales</label>
+            <select id="guest-count" name="guests" required>
+              <option value="">Número de personas</option>
+              <option value="1">1 persona</option><option value="2">2 personas</option>
+              <option value="3">3 personas</option><option value="4">4 personas</option>
+              <option value="5">5 personas</option><option value="6">6 personas</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="guest-phone">Teléfono</label>
+            <input id="guest-phone" name="phone" type="tel" autocomplete="tel" placeholder="+34 600 000 000" required>
+          </div>
+          <div class="field field-full">
+            <label for="referral-code">Código de embajador <span>(opcional)</span></label>
+            <input id="referral-code" name="referralCode" type="text" autocomplete="off" maxlength="24">
+          </div>
+          <div class="field field-full">
+            <label for="booking-notes">Notas para nuestro equipo <span>(opcional)</span></label>
+            <textarea id="booking-notes" name="notes" placeholder="Alergias, ocasión especial u otros detalles"></textarea>
+          </div>
+          <label class="consent-row field-full"><input type="checkbox" name="consent" required> Acepto que el restaurante utilice estos datos para gestionar mi solicitud de reserva.</label>
+          <button class="button button-dark" type="submit">Solicitar reserva</button>
+          <p class="form-note">La solicitud no queda confirmada hasta que nuestro equipo se ponga en contacto contigo.</p>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <div class="reservation-result field-full" id="reservation-result" hidden>
+            <h3>Solicitud registrada</h3>
+            <p id="reservation-reference"></p>
+            <div class="gift-qr" id="reservation-qr" role="img" aria-label="Código QR de la reserva"></div>
+            <button class="text-button" id="download-reservation-qr" type="button">Descargar QR de reserva</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="ambassador-section" id="embajadores" aria-labelledby="ambassador-title">
+      <div class="container ambassador-grid">
+        <div>
+          <p class="eyebrow">El círculo Javier Martín</p>
+          <h2 id="ambassador-title">La hospitalidad<br>se comparte.</h2>
+          <p>Recomienda la experiencia a alguien cercano. El equipo valida las visitas y menciones desde el panel de sala; los puntos se asignan una sola vez.</p>
+        </div>
+        <a class="button button-outline" href="#reservas">Ven con tu embajador</a>
+      </div>
+    </section>
+
+    <section class="staff-section" id="panel-sala" aria-labelledby="staff-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Acceso de equipo</p>
+          <h2 id="staff-title">Panel de sala.</h2>
+          <p>Acceso restringido al personal autorizado.</p>
+        </div>
+        <form class="staff-login" id="staff-login">
+          <div class="field"><label for="staff-email">Correo del equipo</label><input id="staff-email" type="email" autocomplete="username" required></div>
+          <div class="field"><label for="staff-password">Contraseña</label><input id="staff-password" type="password" autocomplete="current-password" required></div>
+          <button class="button button-dark" type="submit">Iniciar sesión</button>
+          <button class="text-button" id="staff-logout" type="button" hidden>Cerrar sesión</button>
+          <p class="gift-status" id="staff-message" role="status" aria-live="polite"></p>
+        </form>
+        <div class="staff-tools" id="staff-tools" hidden>
+          <div class="staff-tool-grid">
+            <form class="gift-panel staff-scan-form" id="staff-qr-form">
+              <h3>Verificar reserva o tarjeta</h3>
+              <div class="field"><label for="staff-qr-code">Código QR / código de tarjeta</label><input id="staff-qr-code" autocomplete="off" required></div>
+              <div class="gift-validation-actions">
+                <button class="button button-dark" type="submit">Verificar</button>
+                <button class="button button-outline" id="staff-scan" type="button">Escanear con cámara</button>
+              </div>
+              <video class="gift-scanner" id="staff-camera" playsinline hidden></video>
+              <p class="gift-status" id="staff-qr-result" role="status" aria-live="polite"></p>
+              <button class="button button-dark" id="staff-redeem" type="button" hidden>Marcar tarjeta como canjeada</button>
+              <label class="consent-row" id="redeem-confirm-row" hidden><input type="checkbox" id="redeem-confirm"> Confirmo el canje presencial de esta tarjeta.</label>
+              <button class="button button-dark" id="staff-attend" type="button" hidden>Registrar asistencia y puntos</button>
+              <button class="button button-outline" id="staff-vip" type="button" hidden>Marcar cliente como VIP</button>
+            </form>
+            <form class="gift-panel staff-mention-form" id="staff-mention-form">
+              <h3>Validar mención social</h3>
+              <div class="field"><label for="mention-referral">Código de embajador</label><input id="mention-referral" required></div>
+              <div class="field"><label for="mention-url">Enlace público de la mención</label><input id="mention-url" type="url" placeholder="https://…" required></div>
+                <label class="consent-row"><input type="checkbox" id="mention-reviewed" required> He revisado manualmente que el enlace muestra una mención pública válida.</label>
+              <button class="button button-dark" type="submit">Verificar y sumar puntos</button>
+            </form>
+            <form class="gift-panel staff-ambassador-form" id="staff-ambassador-form">
+              <h3>Alta de embajador</h3>
+              <div class="field"><label for="ambassador-name">Nombre</label><input id="ambassador-name" required></div>
+              <div class="field"><label for="ambassador-email">Correo electrónico</label><input id="ambassador-email" type="email" required></div>
+              <button class="button button-dark" type="submit">Crear código de referido</button>
+            </form>
+          </div>
+          <p class="gift-status" id="staff-action-message" role="status" aria-live="polite"></p>
+          <div id="ambassador-list" class="ambassador-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">J</span><span>JAVIER MARTÍN</span></a>
+          <p>Alta cocina contemporánea</p>
+        </div>
+        <nav class="footer-links" aria-label="Enlaces del pie de página">
+          <a href="#historia">La casa</a><a href="#menu">La carta</a><a href="#tarjetas-regalo">Tarjetas regalo</a><a href="#reservas">Reservas</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#panel-sala">Panel de sala</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Javier Martín. Todos los derechos reservados.</span>
+        <span>Ubicación del restaurante</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/qrcode.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

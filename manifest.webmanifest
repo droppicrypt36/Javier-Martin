@@ -1,0 +1,19 @@
+{
+  "name": "Javier Martín — Alta cocina",
+  "short_name": "Javier Martín",
+  "description": "Alta cocina contemporánea, reservas y experiencias narradas.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#111512",
+  "theme_color": "#111512",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
